@@ -19,6 +19,13 @@ implementation is written together with AI coding agents.
 - **[Dictation OS](https://github.com/olli-hoffi/dictation-app)** — fully offline, on-device
   dictation for macOS (Swift)
 
+#### Research
+
+- **[MSc thesis](https://github.com/olli-hoffi/msc-thesis)** — my master's thesis on message
+  framing in conservation communication: a content analysis plus a naturalistic Instagram ad
+  field study in Namibia, campaign site live at
+  [namibiawatercrisis.com](https://namibiawatercrisis.com)
+
 #### Elsewhere
 
 - LinkedIn: [oliver-hoffmann](https://linkedin.com/in/oliver-hoffmann-8455101b2)
